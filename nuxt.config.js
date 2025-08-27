@@ -45,7 +45,7 @@ export default {
   ],
   
   axios: {
-    baseUrl: 'https://playground.mockoon.com/'
+    baseUrl: 'http://api.weatherapi.com/v1/current.json?key=57f33a34c9d74d14ac843214251908&q=Philippines&aqi=no'
   },
 
   // Vuetify module configuration: https://go.nuxtjs.dev/config-vuetify
